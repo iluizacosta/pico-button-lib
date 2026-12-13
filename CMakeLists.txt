@@ -35,7 +35,10 @@ pico_sdk_init()
 
 # Add executable. Default name is the project name, version 0.1
 
-add_executable(button-manager-project button-manager-project.c )
+add_executable(button-manager-project
+    main.c
+    library.c
+)
 
 pico_set_program_name(button-manager-project "button-manager-project")
 pico_set_program_version(button-manager-project "0.1")
