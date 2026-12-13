@@ -14,22 +14,22 @@
 
 ---
 
-## 📖 Sobre
+## Sobre
 
 A **Pico Button Library** é uma biblioteca em C que facilita a leitura de botões no microcontrolador **Raspberry Pi Pico W**, desenvolvida para a placa **BitDogLab**.
 
 Ler um botão parece simples, mas o ruído mecânico (*bounce*) gera leituras falsas e obriga a repetir a mesma lógica em todo projeto. Esta biblioteca resolve isso: ela faz o **debounce por software** e entrega **eventos prontos** para você usar no laço principal.
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-- ⚡ **Debounce por software** de 50 ms, sem usar interrupções
-- 🎯 **Três tipos de evento:** pressionar, soltar e clicar
-- 🔁 **Eventos de consumo único:** cada evento é lido uma vez, sem repetição
-- 🧩 **API pequena e simples:** uma struct e cinco funções
-- ♻️ **Reutilizável:** crie quantos botões precisar, cada um com seu próprio estado
-- 📚 **Documentada com Doxygen**
+-  **Debounce por software** de 50 ms, sem usar interrupções
+-  **Três tipos de evento:** pressionar, soltar e clicar
+-  **Eventos de consumo único:** cada evento é lido uma vez, sem repetição
+-  **API pequena e simples:** uma struct e cinco funções
+-  **Reutilizável:** crie quantos botões precisar, cada um com seu próprio estado
+-  **Documentada com Doxygen**
 
-## 🧰 Hardware
+##  Hardware
 
 Pinos usados no exemplo (placa **BitDogLab**):
 
@@ -43,7 +43,7 @@ Pinos usados no exemplo (placa **BitDogLab**):
 
 > Os botões são lidos com **pull-up interno**: nível baixo (`0`) significa pressionado.
 
-## 🚀 Início rápido
+##  Início rápido
 
 ### Uso básico
 
@@ -88,7 +88,7 @@ while (true) {
 }
 ```
 
-## 🧪 Programa de demonstração
+## Programa de demonstração
 
 O `main.c` mostra a biblioteca em ação com os botões A e B e o LED RGB:
 
@@ -106,7 +106,7 @@ Botao A solto!
 Clique no botao A!
 ```
 
-## 📚 Referência da API
+## Referência da API
 
 | Função | Descrição |
 |--------|-----------|
@@ -132,7 +132,7 @@ Eventos:                 pressed_event      released_event
 - `pressed` dispara ao pressionar; `released` e `clicked` disparam ao soltar.
 - Cada `button_was_*()` **consome** o evento: a segunda chamada seguida retorna `false`.
 
-## 🛠️ Compilação
+## Compilação
 
 ### Pré-requisitos
 
@@ -165,7 +165,7 @@ make -j4
 
 Para ver as mensagens no terminal, abra o monitor serial na porta USB da placa.
 
-## 📘 Documentação
+## Documentação
 
 A documentação completa é gerada com **Doxygen**:
 
@@ -176,7 +176,7 @@ doxygen Doxyfile
 
 Depois abra `docs/html/index.html` no navegador.
 
-## 📁 Estrutura do projeto
+## Estrutura do projeto
 
 ```
 .
@@ -190,15 +190,8 @@ Depois abra `docs/html/index.html` no navegador.
 └── pico_sdk_import.cmake
 ```
 
-## ⚠️ Limitações
+## Limitações
 
 - Funciona por **polling**: `button_update()` precisa ser chamada com frequência. Um `sleep_ms()` muito longo no laço pode fazer você perder transições.
 - O tempo de debounce é fixo em **50 ms** (`DEBOUNCE_TIME` em `library.c`).
 - Não há detecção de clique duplo nem de pressionamento longo.
-
-
-## 👩‍💻 Autora
-
-**Ana Luiza** · Engenharia de Computação, UFRN
-
-[![GitHub](https://img.shields.io/badge/GitHub-iluizacosta-181717?logo=github)](https://github.com/iluizacosta)
