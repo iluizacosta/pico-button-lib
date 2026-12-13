@@ -1,0 +1,326 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pico Button Library: Referência do Arquivo main.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pico Button Library<span id="projectnumber">&#160;0.1</span>
+   </div>
+   <div id="projectbrief">Gerenciamento de eventos de botoes no Raspberry Pi Pico W (BitDogLab)</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Busca');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Referência do Arquivo main.c</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Programa de demonstração da biblioteca de botões.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &quot;pico/stdlib.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="library_8h_source.html">library.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para main.c:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="main_8c__incl.svg" width="227" height="183"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="main_8c_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
+Definições e Macros</h2></td></tr>
+<tr><td colspan="2"><div class="groupHeader">Pinos do LED RGB</div></td></tr>
+<tr class="memitem:a31e20330f8ce94e0dd10b005a15c5898" id="r_a31e20330f8ce94e0dd10b005a15c5898"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#a31e20330f8ce94e0dd10b005a15c5898">LED_RED</a>&#160;&#160;&#160;13</td></tr>
+<tr class="separator:a31e20330f8ce94e0dd10b005a15c5898"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca338dbd19d7940923334629f6e5f3b7" id="r_aca338dbd19d7940923334629f6e5f3b7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#aca338dbd19d7940923334629f6e5f3b7">LED_GREEN</a>&#160;&#160;&#160;11</td></tr>
+<tr class="separator:aca338dbd19d7940923334629f6e5f3b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae2e40566d27689f8581d7b0f12271d45" id="r_ae2e40566d27689f8581d7b0f12271d45"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#ae2e40566d27689f8581d7b0f12271d45">LED_BLUE</a>&#160;&#160;&#160;12</td></tr>
+<tr class="separator:ae2e40566d27689f8581d7b0f12271d45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr><td colspan="2"><div class="groupHeader">Pinos dos botões</div></td></tr>
+<tr class="memitem:a9cd67f3be58dbc886c0def221160536b" id="r_a9cd67f3be58dbc886c0def221160536b"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#a9cd67f3be58dbc886c0def221160536b">BUTTON_A</a>&#160;&#160;&#160;5</td></tr>
+<tr class="separator:a9cd67f3be58dbc886c0def221160536b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94a5d8e6a479582220c135a95b935948" id="r_a94a5d8e6a479582220c135a95b935948"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#a94a5d8e6a479582220c135a95b935948">BUTTON_B</a>&#160;&#160;&#160;6</td></tr>
+<tr class="separator:a94a5d8e6a479582220c135a95b935948"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a7b3b624857fba1776c75412289a20230" id="r_a7b3b624857fba1776c75412289a20230"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#a7b3b624857fba1776c75412289a20230">led_init</a> ()</td></tr>
+<tr class="memdesc:a7b3b624857fba1776c75412289a20230"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configura os pinos do LED RGB como saída e os mantém apagados.  <br /></td></tr>
+<tr class="separator:a7b3b624857fba1776c75412289a20230"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc2097ca97676d837d10c05c33ed6adc" id="r_afc2097ca97676d837d10c05c33ed6adc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#afc2097ca97676d837d10c05c33ed6adc">led_color</a> (bool red, bool green, bool blue)</td></tr>
+<tr class="memdesc:afc2097ca97676d837d10c05c33ed6adc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define a cor do LED RGB ligando ou desligando cada canal.  <br /></td></tr>
+<tr class="separator:afc2097ca97676d837d10c05c33ed6adc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4" id="r_ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
+<tr class="memdesc:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ponto de entrada do programa.  <br /></td></tr>
+<tr class="separator:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Programa de demonstração da biblioteca de botões. </p>
+<p>Lê os botões A e B da BitDogLab, imprime os eventos pela saída serial (USB) e controla a cor do LED RGB de acordo com o estado dos botões. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="main_8c_source.html">main.c</a>.</p>
+</div><h2 class="groupheader">Definições e macros</h2>
+<a id="a9cd67f3be58dbc886c0def221160536b" name="a9cd67f3be58dbc886c0def221160536b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cd67f3be58dbc886c0def221160536b">&#9670;&#160;</a></span>BUTTON_A</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define BUTTON_A&#160;&#160;&#160;5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>GPIO do botão A. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8c_source.html#l00022">22</a> do arquivo <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="a94a5d8e6a479582220c135a95b935948" name="a94a5d8e6a479582220c135a95b935948"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94a5d8e6a479582220c135a95b935948">&#9670;&#160;</a></span>BUTTON_B</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define BUTTON_B&#160;&#160;&#160;6</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>GPIO do botão B. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8c_source.html#l00023">23</a> do arquivo <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="ae2e40566d27689f8581d7b0f12271d45" name="ae2e40566d27689f8581d7b0f12271d45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2e40566d27689f8581d7b0f12271d45">&#9670;&#160;</a></span>LED_BLUE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LED_BLUE&#160;&#160;&#160;12</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>GPIO do canal azul do LED RGB. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8c_source.html#l00017">17</a> do arquivo <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="aca338dbd19d7940923334629f6e5f3b7" name="aca338dbd19d7940923334629f6e5f3b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca338dbd19d7940923334629f6e5f3b7">&#9670;&#160;</a></span>LED_GREEN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LED_GREEN&#160;&#160;&#160;11</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>GPIO do canal verde do LED RGB. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8c_source.html#l00016">16</a> do arquivo <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="a31e20330f8ce94e0dd10b005a15c5898" name="a31e20330f8ce94e0dd10b005a15c5898"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31e20330f8ce94e0dd10b005a15c5898">&#9670;&#160;</a></span>LED_RED</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LED_RED&#160;&#160;&#160;13</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>GPIO do canal vermelho do LED RGB. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8c_source.html#l00015">15</a> do arquivo <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Funções</h2>
+<a id="afc2097ca97676d837d10c05c33ed6adc" name="afc2097ca97676d837d10c05c33ed6adc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc2097ca97676d837d10c05c33ed6adc">&#9670;&#160;</a></span>led_color()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void led_color </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>red</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>green</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>blue</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Define a cor do LED RGB ligando ou desligando cada canal. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">red</td><td><code>true</code> para acender o canal vermelho. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">green</td><td><code>true</code> para acender o canal verde. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">blue</td><td><code>true</code> para acender o canal azul. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="main_8c_source.html#l00053">53</a> do arquivo <a class="el" href="main_8c_source.html">main.c</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="main_8c_afc2097ca97676d837d10c05c33ed6adc_icgraph.svg" width="195" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a7b3b624857fba1776c75412289a20230" name="a7b3b624857fba1776c75412289a20230"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b3b624857fba1776c75412289a20230">&#9670;&#160;</a></span>led_init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void led_init </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Configura os pinos do LED RGB como saída e os mantém apagados. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8c_source.html#l00029">29</a> do arquivo <a class="el" href="main_8c_source.html">main.c</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="main_8c_a7b3b624857fba1776c75412289a20230_icgraph.svg" width="184" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae66f6b31b5ad750f1fe042a706a4e3d4" name="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ponto de entrada do programa. </p>
+<p>Inicializa a saída serial, o LED e os botões A e B. No laço principal:</p><ol type="1">
+<li>atualiza o estado dos botões;</li>
+<li>imprime no terminal os eventos de pressionar, soltar e clicar;</li>
+<li>ajusta o LED: rosa com apenas A pressionado, azul com apenas B pressionado e apagado nos demais casos.</li>
+</ol>
+<dl class="section return"><dt>Retorna</dt><dd>Nunca retorna (laço infinito). </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="main_8c_source.html#l00071">71</a> do arquivo <a class="el" href="main_8c_source.html">main.c</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="main_8c_ae66f6b31b5ad750f1fe042a706a4e3d4_cgraph.svg" width="274" height="382"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

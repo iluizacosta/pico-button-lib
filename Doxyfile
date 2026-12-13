@@ -1,0 +1,27 @@
+PROJECT_NAME           = "Pico Button Library"
+PROJECT_NUMBER         = 0.1
+PROJECT_BRIEF          = "Gerenciamento de eventos de botoes no Raspberry Pi Pico W (BitDogLab)"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Brazilian
+INPUT                  = main.c library.c library.h docs/mainpage.dox
+FILE_PATTERNS          = *.c *.h *.dox
+RECURSIVE              = NO
+OPTIMIZE_OUTPUT_FOR_C  = YES
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+GRAPHICAL_HIERARCHY    = YES
+INCLUDE_GRAPH          = YES
+DOT_IMAGE_FORMAT       = svg
+INTERACTIVE_SVG        = YES
+MARKDOWN_SUPPORT       = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_NO_PARAMDOC       = YES
+# Os cabeçalhos do Pico SDK não estão no escopo da documentação
+SKIP_FUNCTION_MACROS   = YES

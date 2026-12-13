@@ -1,0 +1,136 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pico Button Library: Pico Button Library</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pico Button Library<span id="projectnumber">&#160;0.1</span>
+   </div>
+   <div id="projectbrief">Gerenciamento de eventos de botoes no Raspberry Pi Pico W (BitDogLab)</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Busca');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Pico <a class="el" href="structButton.html" title="Estado e eventos de um botão.">Button</a> Library </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><h1><a class="anchor" id="intro"></a>
+Introdução</h1>
+<p>Biblioteca em C para gerenciamento de eventos de botões no microcontrolador Raspberry Pi Pico W, utilizando a placa de desenvolvimento BitDogLab.</p>
+<p>A biblioteca faz debounce por software (50 ms) e expõe eventos de <b>pressionamento</b>, <b>soltura</b> e <b>clique</b>, que podem ser consultados por polling no laço principal.</p>
+<h1><a class="anchor" id="hw"></a>
+Hardware</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Componente   </th><th class="markdownTableHeadNone">GPIO    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Botão A   </td><td class="markdownTableBodyNone">5    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Botão B   </td><td class="markdownTableBodyNone">6    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">LED vermelho   </td><td class="markdownTableBodyNone">13    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">LED verde   </td><td class="markdownTableBodyNone">11    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">LED azul   </td><td class="markdownTableBodyNone">12   </td></tr>
+</table>
+<p>Os botões são lidos com pull-up interno: nível baixo = pressionado.</p>
+<h1><a class="anchor" id="usage"></a>
+Uso básico</h1>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="library_8h.html">library.h</a>&quot;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">struct </span><a class="code hl_struct" href="structButton.html">Button</a> btn;</div>
+<div class="line"><a class="code hl_function" href="library_8c.html#a3dd3f63244ba33709c3b09e013d21fba">button_init</a>(&amp;btn, 5);</div>
+<div class="line"> </div>
+<div class="line"><span class="keywordflow">while</span> (<span class="keyword">true</span>) {</div>
+<div class="line">    <a class="code hl_function" href="library_8c.html#a74876c2e4192e88cfe566334e16f6bb5">button_update</a>(&amp;btn);</div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordflow">if</span> (<a class="code hl_function" href="library_8c.html#a4f7c234814d9c9ef3275e00e787651a3">button_was_clicked</a>(&amp;btn)) {</div>
+<div class="line">        printf(<span class="stringliteral">&quot;Clique!\n&quot;</span>);</div>
+<div class="line">    }</div>
+<div class="line">    sleep_ms(5);</div>
+<div class="line">}</div>
+<div class="ttc" id="alibrary_8c_html_a3dd3f63244ba33709c3b09e013d21fba"><div class="ttname"><a href="library_8c.html#a3dd3f63244ba33709c3b09e013d21fba">button_init</a></div><div class="ttdeci">void button_init(struct Button *button, uint gpio)</div><div class="ttdoc">Inicializa um botão.</div><div class="ttdef"><b>Definição</b> <a href="library_8c_source.html#l00017">library.c:17</a></div></div>
+<div class="ttc" id="alibrary_8c_html_a4f7c234814d9c9ef3275e00e787651a3"><div class="ttname"><a href="library_8c.html#a4f7c234814d9c9ef3275e00e787651a3">button_was_clicked</a></div><div class="ttdeci">bool button_was_clicked(struct Button *button)</div><div class="ttdoc">Verifica se ocorreu um clique (pressionar e soltar).</div><div class="ttdef"><b>Definição</b> <a href="library_8c_source.html#l00094">library.c:94</a></div></div>
+<div class="ttc" id="alibrary_8c_html_a74876c2e4192e88cfe566334e16f6bb5"><div class="ttname"><a href="library_8c.html#a74876c2e4192e88cfe566334e16f6bb5">button_update</a></div><div class="ttdeci">void button_update(struct Button *button)</div><div class="ttdoc">Atualiza o estado do botão e gera eventos.</div><div class="ttdef"><b>Definição</b> <a href="library_8c_source.html#l00038">library.c:38</a></div></div>
+<div class="ttc" id="alibrary_8h_html"><div class="ttname"><a href="library_8h.html">library.h</a></div><div class="ttdoc">Biblioteca de gerenciamento de eventos de botões (com debounce).</div></div>
+<div class="ttc" id="astructButton_html"><div class="ttname"><a href="structButton.html">Button</a></div><div class="ttdoc">Estado e eventos de um botão.</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00029">library.h:29</a></div></div>
+</div><!-- fragment --><h1><a class="anchor" id="events"></a>
+Modelo de eventos</h1>
+<ul>
+<li><a class="el" href="library_8c.html#ac2814c15d4789a19fd0fbe0d65771485" title="Verifica se ocorreu um evento de pressionamento.">button_was_pressed()</a>: verdadeiro uma vez, ao pressionar.</li>
+<li><a class="el" href="library_8c.html#a5f4c59161000184c8ecdcace42abb55d" title="Verifica se ocorreu um evento de soltura.">button_was_released()</a>: verdadeiro uma vez, ao soltar.</li>
+<li><a class="el" href="library_8c.html#a4f7c234814d9c9ef3275e00e787651a3" title="Verifica se ocorreu um clique (pressionar e soltar).">button_was_clicked()</a>: verdadeiro uma vez, ao soltar (pressionar + soltar).</li>
+<li><a class="el" href="library_8c.html#acfdc000c7dbc8c3092afdf6ec5563cc1" title="Informa se o botão está atualmente pressionado.">button_is_pressed()</a>: estado atual, não consome eventos.</li>
+</ul>
+<p>Cada consulta de evento o <b>consome</b> (limpa a flag correspondente).</p>
+<h1><a class="anchor" id="build"></a>
+Compilação</h1>
+<p>Projeto baseado no Pico SDK 2.3.1 e CMake. Placa alvo: <code>pico_w</code>. Arquivos: <a class="el" href="main_8c.html">main.c</a>, <a class="el" href="library_8c.html">library.c</a>, <a class="el" href="library_8h.html">library.h</a>. </p>
+</div></div><!-- PageDoc -->
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

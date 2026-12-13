@@ -1,0 +1,51 @@
+/**
+ * @mainpage Pico Button Library
+ *
+ * @section intro Introdução
+ * Biblioteca em C para gerenciamento de eventos de botões no microcontrolador
+ * Raspberry Pi Pico W, utilizando a placa de desenvolvimento BitDogLab.
+ *
+ * A biblioteca faz debounce por software (50 ms) e expõe eventos de
+ * **pressionamento**, **soltura** e **clique**, que podem ser consultados por
+ * polling no laço principal.
+ *
+ * @section hw Hardware
+ * | Componente      | GPIO |
+ * |-----------------|------|
+ * | Botão A         | 5    |
+ * | Botão B         | 6    |
+ * | LED vermelho    | 13   |
+ * | LED verde       | 11   |
+ * | LED azul        | 12   |
+ *
+ * Os botões são lidos com pull-up interno: nível baixo = pressionado.
+ *
+ * @section usage Uso básico
+ * @code{.c}
+ * #include "library.h"
+ *
+ * struct Button btn;
+ * button_init(&btn, 5);
+ *
+ * while (true) {
+ *     button_update(&btn);
+ *
+ *     if (button_was_clicked(&btn)) {
+ *         printf("Clique!\n");
+ *     }
+ *     sleep_ms(5);
+ * }
+ * @endcode
+ *
+ * @section events Modelo de eventos
+ * - button_was_pressed(): verdadeiro uma vez, ao pressionar.
+ * - button_was_released(): verdadeiro uma vez, ao soltar.
+ * - button_was_clicked(): verdadeiro uma vez, ao soltar (pressionar + soltar).
+ * - button_is_pressed(): estado atual, não consome eventos.
+ *
+ * Cada consulta de evento o **consome** (limpa a flag correspondente).
+ *
+ * @section build Compilação
+ * Projeto baseado no Pico SDK 2.3.1 e CMake. Placa alvo: @c pico_w.
+ * Arquivos: @ref main.c, @ref library.c, @ref library.h.
+ */

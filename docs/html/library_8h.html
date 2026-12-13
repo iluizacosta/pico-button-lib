@@ -1,0 +1,361 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pico Button Library: Referência do Arquivo library.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pico Button Library<span id="projectnumber">&#160;0.1</span>
+   </div>
+   <div id="projectbrief">Gerenciamento de eventos de botoes no Raspberry Pi Pico W (BitDogLab)</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Busca');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Estruturas de Dados</a> &#124;
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Referência do Arquivo library.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Biblioteca de gerenciamento de eventos de botões (com debounce).  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &quot;pico/stdlib.h&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para library.h:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="library_8h__incl.svg" width="112" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="library_8h__dep__incl.svg" width="176" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="library_8h_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Estruturas de Dados</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structButton.html">Button</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Estado e eventos de um botão.  <a href="structButton.html#details">Mais...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a3dd3f63244ba33709c3b09e013d21fba" id="r_a3dd3f63244ba33709c3b09e013d21fba"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="library_8h.html#a3dd3f63244ba33709c3b09e013d21fba">button_init</a> (struct <a class="el" href="structButton.html">Button</a> *button, uint gpio)</td></tr>
+<tr class="memdesc:a3dd3f63244ba33709c3b09e013d21fba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa um botão.  <br /></td></tr>
+<tr class="separator:a3dd3f63244ba33709c3b09e013d21fba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74876c2e4192e88cfe566334e16f6bb5" id="r_a74876c2e4192e88cfe566334e16f6bb5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="library_8h.html#a74876c2e4192e88cfe566334e16f6bb5">button_update</a> (struct <a class="el" href="structButton.html">Button</a> *button)</td></tr>
+<tr class="memdesc:a74876c2e4192e88cfe566334e16f6bb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atualiza o estado do botão e gera eventos.  <br /></td></tr>
+<tr class="separator:a74876c2e4192e88cfe566334e16f6bb5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfdc000c7dbc8c3092afdf6ec5563cc1" id="r_acfdc000c7dbc8c3092afdf6ec5563cc1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="library_8h.html#acfdc000c7dbc8c3092afdf6ec5563cc1">button_is_pressed</a> (struct <a class="el" href="structButton.html">Button</a> *button)</td></tr>
+<tr class="memdesc:acfdc000c7dbc8c3092afdf6ec5563cc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Informa se o botão está atualmente pressionado.  <br /></td></tr>
+<tr class="separator:acfdc000c7dbc8c3092afdf6ec5563cc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac2814c15d4789a19fd0fbe0d65771485" id="r_ac2814c15d4789a19fd0fbe0d65771485"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="library_8h.html#ac2814c15d4789a19fd0fbe0d65771485">button_was_pressed</a> (struct <a class="el" href="structButton.html">Button</a> *button)</td></tr>
+<tr class="memdesc:ac2814c15d4789a19fd0fbe0d65771485"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica se ocorreu um evento de pressionamento.  <br /></td></tr>
+<tr class="separator:ac2814c15d4789a19fd0fbe0d65771485"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f4c59161000184c8ecdcace42abb55d" id="r_a5f4c59161000184c8ecdcace42abb55d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="library_8h.html#a5f4c59161000184c8ecdcace42abb55d">button_was_released</a> (struct <a class="el" href="structButton.html">Button</a> *button)</td></tr>
+<tr class="memdesc:a5f4c59161000184c8ecdcace42abb55d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica se ocorreu um evento de soltura.  <br /></td></tr>
+<tr class="separator:a5f4c59161000184c8ecdcace42abb55d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4f7c234814d9c9ef3275e00e787651a3" id="r_a4f7c234814d9c9ef3275e00e787651a3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="library_8h.html#a4f7c234814d9c9ef3275e00e787651a3">button_was_clicked</a> (struct <a class="el" href="structButton.html">Button</a> *button)</td></tr>
+<tr class="memdesc:a4f7c234814d9c9ef3275e00e787651a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica se ocorreu um clique (pressionar e soltar).  <br /></td></tr>
+<tr class="separator:a4f7c234814d9c9ef3275e00e787651a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Biblioteca de gerenciamento de eventos de botões (com debounce). </p>
+<p>Fornece uma API para ler botões ligados a GPIOs do Raspberry Pi Pico W (placa BitDogLab), aplicando debounce por software e expondo eventos de pressionamento, soltura e clique.</p>
+<dl class="section author"><dt>Autor</dt><dd>Ana Luiza </dd></dl>
+<dl class="section version"><dt>Versão</dt><dd>0.1 </dd></dl>
+
+<p class="definition">Definição no arquivo <a class="el" href="library_8h_source.html">library.h</a>.</p>
+</div><h2 class="groupheader">Funções</h2>
+<a id="a3dd3f63244ba33709c3b09e013d21fba" name="a3dd3f63244ba33709c3b09e013d21fba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3dd3f63244ba33709c3b09e013d21fba">&#9670;&#160;</a></span>button_init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void button_init </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structButton.html">Button</a> *&#160;</td>
+          <td class="paramname"><em>button</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint&#160;</td>
+          <td class="paramname"><em>gpio</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicializa um botão. </p>
+<p>Configura o GPIO como entrada com resistor de pull-up interno (o botão é considerado pressionado quando o pino está em nível baixo), lê o estado inicial e zera todos os eventos pendentes.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">button</td><td>Ponteiro para a estrutura do botão a ser inicializada. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">gpio</td><td>Número do GPIO ao qual o botão está ligado.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Pré-condição</dt><dd><code>button</code> não pode ser <code>NULL</code>. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="library_8c_source.html#l00017">17</a> do arquivo <a class="el" href="library_8c_source.html">library.c</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="library_8h_a3dd3f63244ba33709c3b09e013d21fba_icgraph.svg" width="206" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="acfdc000c7dbc8c3092afdf6ec5563cc1" name="acfdc000c7dbc8c3092afdf6ec5563cc1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfdc000c7dbc8c3092afdf6ec5563cc1">&#9670;&#160;</a></span>button_is_pressed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool button_is_pressed </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structButton.html">Button</a> *&#160;</td>
+          <td class="paramname"><em>button</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Informa se o botão está atualmente pressionado. </p>
+<p>Retorna o estado estável (após debounce). Não consome eventos.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">button</td><td>Ponteiro para o botão. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd><code>true</code> se o botão está pressionado, <code>false</code> caso contrário. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="library_8c_source.html#l00073">73</a> do arquivo <a class="el" href="library_8c_source.html">library.c</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="library_8h_acfdc000c7dbc8c3092afdf6ec5563cc1_icgraph.svg" width="254" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a74876c2e4192e88cfe566334e16f6bb5" name="a74876c2e4192e88cfe566334e16f6bb5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74876c2e4192e88cfe566334e16f6bb5">&#9670;&#160;</a></span>button_update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void button_update </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structButton.html">Button</a> *&#160;</td>
+          <td class="paramname"><em>button</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Atualiza o estado do botão e gera eventos. </p>
+<p>Lê o pino, aplica debounce e atualiza o estado estável do botão. Um novo estado só é aceito depois de permanecer inalterado por <code>DEBOUNCE_TIME</code> (50 ms). Quando o estado estável muda, os eventos correspondentes são marcados como pendentes:</p><ul>
+<li>pressionado: <code>pressed_event</code>;</li>
+<li>solto: <code>released_event</code> e <code>clicked_event</code>.</li>
+</ul>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">button</td><td>Ponteiro para o botão a ser atualizado.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Observação</dt><dd>Deve ser chamada com frequência (a cada iteração do laço principal) para que as transições não sejam perdidas. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="library_8c_source.html#l00038">38</a> do arquivo <a class="el" href="library_8c_source.html">library.c</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="library_8h_a74876c2e4192e88cfe566334e16f6bb5_icgraph.svg" width="230" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a4f7c234814d9c9ef3275e00e787651a3" name="a4f7c234814d9c9ef3275e00e787651a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f7c234814d9c9ef3275e00e787651a3">&#9670;&#160;</a></span>button_was_clicked()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool button_was_clicked </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structButton.html">Button</a> *&#160;</td>
+          <td class="paramname"><em>button</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica se ocorreu um clique (pressionar e soltar). </p>
+<p>Um clique é registrado no momento da soltura do botão. O evento é consumido: após retornar <code>true</code>, novas chamadas retornam <code>false</code> até o próximo clique.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">button</td><td>Ponteiro para o botão. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd><code>true</code> se houve um clique desde a última consulta. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="library_8c_source.html#l00094">94</a> do arquivo <a class="el" href="library_8c_source.html">library.c</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="library_8h_a4f7c234814d9c9ef3275e00e787651a3_icgraph.svg" width="263" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ac2814c15d4789a19fd0fbe0d65771485" name="ac2814c15d4789a19fd0fbe0d65771485"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac2814c15d4789a19fd0fbe0d65771485">&#9670;&#160;</a></span>button_was_pressed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool button_was_pressed </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structButton.html">Button</a> *&#160;</td>
+          <td class="paramname"><em>button</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica se ocorreu um evento de pressionamento. </p>
+<p>O evento é consumido: após retornar <code>true</code>, novas chamadas retornam <code>false</code> até que o botão seja pressionado novamente.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">button</td><td>Ponteiro para o botão. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd><code>true</code> se o botão foi pressionado desde a última consulta. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="library_8c_source.html#l00078">78</a> do arquivo <a class="el" href="library_8c_source.html">library.c</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="library_8h_ac2814c15d4789a19fd0fbe0d65771485_icgraph.svg" width="268" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a5f4c59161000184c8ecdcace42abb55d" name="a5f4c59161000184c8ecdcace42abb55d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f4c59161000184c8ecdcace42abb55d">&#9670;&#160;</a></span>button_was_released()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool button_was_released </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structButton.html">Button</a> *&#160;</td>
+          <td class="paramname"><em>button</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica se ocorreu um evento de soltura. </p>
+<p>O evento é consumido: após retornar <code>true</code>, novas chamadas retornam <code>false</code> até que o botão seja solto novamente.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">button</td><td>Ponteiro para o botão. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd><code>true</code> se o botão foi solto desde a última consulta. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="library_8c_source.html#l00086">86</a> do arquivo <a class="el" href="library_8c_source.html">library.c</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="library_8h_a5f4c59161000184c8ecdcace42abb55d_icgraph.svg" width="274" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

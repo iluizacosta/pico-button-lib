@@ -1,9 +1,19 @@
+/**
+ * @file library.c
+ * @brief Implementação da biblioteca de gerenciamento de botões.
+ *
+ * @see library.h
+ */
 
 #include "library.h"
 
+/**
+ * @def DEBOUNCE_TIME
+ * @brief Tempo mínimo (em ms) que o estado do botão deve permanecer estável
+ *        para ser considerado válido (debounce por software).
+ */
 #define DEBOUNCE_TIME 50
 
-// Inicialização do botão
 void button_init(struct Button *button, uint gpio)
 {
     button->gpio = gpio;
@@ -25,7 +35,6 @@ void button_init(struct Button *button, uint gpio)
     button->last_change = to_ms_since_boot(get_absolute_time());
 }
 
-// Atualização do estado do botão
 void button_update(struct Button *button)
 {
     uint32_t current_time = to_ms_since_boot(get_absolute_time());
@@ -61,13 +70,11 @@ void button_update(struct Button *button)
     }
 }
 
-// Verifica se o botão está pressionado
 bool button_is_pressed(struct Button *button)
 {
     return button->pressed;
 }
 
-// Identifica evento de pressionamento
 bool button_was_pressed(struct Button *button)
 {
     bool event = button->pressed_event;
@@ -76,7 +83,6 @@ bool button_was_pressed(struct Button *button)
     return event;
 }
 
-// Identifica evento de soltura
 bool button_was_released(struct Button *button)
 {
     bool event = button->released_event;
@@ -85,7 +91,6 @@ bool button_was_released(struct Button *button)
     return event;
 }
 
-// Identifica evento de clique
 bool button_was_clicked(struct Button *button)
 {
     bool event = button->clicked_event;

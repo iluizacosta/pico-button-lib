@@ -1,0 +1,132 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pico Button Library: Código-Fonte de library.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pico Button Library<span id="projectnumber">&#160;0.1</span>
+   </div>
+   <div id="projectbrief">Gerenciamento de eventos de botoes no Raspberry Pi Pico W (BitDogLab)</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Busca');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">library.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="library_8h.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#ifndef LIBRARY_H</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#define LIBRARY_H</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &quot;pico/stdlib.h&quot;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="};">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="structButton.html">   29</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structButton.html">Button</a> {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="structButton.html#a539d8891b81a38417aa06a509152a2d9">   30</a></span>    uint <a class="code hl_variable" href="structButton.html#a539d8891b81a38417aa06a509152a2d9">gpio</a>;            </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="structButton.html#a5e7b737e832d3567e3bb1fa0b5064b76">   31</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="structButton.html#a5e7b737e832d3567e3bb1fa0b5064b76">pressed</a>;         </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="structButton.html#a1180b2e2a71a187a77e771c5714eb398">   32</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="structButton.html#a1180b2e2a71a187a77e771c5714eb398">previous_state</a>;  </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="structButton.html#a7ee8485d19603ca64d69790149d82a70">   33</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="structButton.html#a7ee8485d19603ca64d69790149d82a70">pressed_event</a>;   </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="structButton.html#a32cfb4195f1ffed5250c4d8abc788deb">   34</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="structButton.html#a32cfb4195f1ffed5250c4d8abc788deb">released_event</a>;  </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="structButton.html#aac16e354559acd6d61edf7fc4b38127e">   35</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="structButton.html#aac16e354559acd6d61edf7fc4b38127e">clicked_event</a>;   </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="structButton.html#a70b0e24ab69d02f5cd5aa24fd7a7e9b7">   36</a></span>    uint32_t <a class="code hl_variable" href="structButton.html#a70b0e24ab69d02f5cd5aa24fd7a7e9b7">last_change</a>; </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>};</div>
+</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="keywordtype">void</span> <a class="code hl_function" href="library_8h.html#a3dd3f63244ba33709c3b09e013d21fba">button_init</a>(<span class="keyword">struct</span> <a class="code hl_struct" href="structButton.html">Button</a> *button, uint gpio);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="keywordtype">void</span> <a class="code hl_function" href="library_8h.html#a74876c2e4192e88cfe566334e16f6bb5">button_update</a>(<span class="keyword">struct</span> <a class="code hl_struct" href="structButton.html">Button</a> *button);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="keywordtype">bool</span> <a class="code hl_function" href="library_8h.html#acfdc000c7dbc8c3092afdf6ec5563cc1">button_is_pressed</a>(<span class="keyword">struct</span> <a class="code hl_struct" href="structButton.html">Button</a> *button);</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="keywordtype">bool</span> <a class="code hl_function" href="library_8h.html#ac2814c15d4789a19fd0fbe0d65771485">button_was_pressed</a>(<span class="keyword">struct</span> <a class="code hl_struct" href="structButton.html">Button</a> *button);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="keywordtype">bool</span> <a class="code hl_function" href="library_8h.html#a5f4c59161000184c8ecdcace42abb55d">button_was_released</a>(<span class="keyword">struct</span> <a class="code hl_struct" href="structButton.html">Button</a> *button);</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="keywordtype">bool</span> <a class="code hl_function" href="library_8h.html#a4f7c234814d9c9ef3275e00e787651a3">button_was_clicked</a>(<span class="keyword">struct</span> <a class="code hl_struct" href="structButton.html">Button</a> *button);</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span> </div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="preprocessor">#endif </span><span class="comment">/* LIBRARY_H */</span><span class="preprocessor"></span></div>
+<div class="ttc" id="alibrary_8h_html_a3dd3f63244ba33709c3b09e013d21fba"><div class="ttname"><a href="library_8h.html#a3dd3f63244ba33709c3b09e013d21fba">button_init</a></div><div class="ttdeci">void button_init(struct Button *button, uint gpio)</div><div class="ttdoc">Inicializa um botão.</div><div class="ttdef"><b>Definição</b> <a href="library_8c_source.html#l00017">library.c:17</a></div></div>
+<div class="ttc" id="alibrary_8h_html_a4f7c234814d9c9ef3275e00e787651a3"><div class="ttname"><a href="library_8h.html#a4f7c234814d9c9ef3275e00e787651a3">button_was_clicked</a></div><div class="ttdeci">bool button_was_clicked(struct Button *button)</div><div class="ttdoc">Verifica se ocorreu um clique (pressionar e soltar).</div><div class="ttdef"><b>Definição</b> <a href="library_8c_source.html#l00094">library.c:94</a></div></div>
+<div class="ttc" id="alibrary_8h_html_a5f4c59161000184c8ecdcace42abb55d"><div class="ttname"><a href="library_8h.html#a5f4c59161000184c8ecdcace42abb55d">button_was_released</a></div><div class="ttdeci">bool button_was_released(struct Button *button)</div><div class="ttdoc">Verifica se ocorreu um evento de soltura.</div><div class="ttdef"><b>Definição</b> <a href="library_8c_source.html#l00086">library.c:86</a></div></div>
+<div class="ttc" id="alibrary_8h_html_a74876c2e4192e88cfe566334e16f6bb5"><div class="ttname"><a href="library_8h.html#a74876c2e4192e88cfe566334e16f6bb5">button_update</a></div><div class="ttdeci">void button_update(struct Button *button)</div><div class="ttdoc">Atualiza o estado do botão e gera eventos.</div><div class="ttdef"><b>Definição</b> <a href="library_8c_source.html#l00038">library.c:38</a></div></div>
+<div class="ttc" id="alibrary_8h_html_ac2814c15d4789a19fd0fbe0d65771485"><div class="ttname"><a href="library_8h.html#ac2814c15d4789a19fd0fbe0d65771485">button_was_pressed</a></div><div class="ttdeci">bool button_was_pressed(struct Button *button)</div><div class="ttdoc">Verifica se ocorreu um evento de pressionamento.</div><div class="ttdef"><b>Definição</b> <a href="library_8c_source.html#l00078">library.c:78</a></div></div>
+<div class="ttc" id="alibrary_8h_html_acfdc000c7dbc8c3092afdf6ec5563cc1"><div class="ttname"><a href="library_8h.html#acfdc000c7dbc8c3092afdf6ec5563cc1">button_is_pressed</a></div><div class="ttdeci">bool button_is_pressed(struct Button *button)</div><div class="ttdoc">Informa se o botão está atualmente pressionado.</div><div class="ttdef"><b>Definição</b> <a href="library_8c_source.html#l00073">library.c:73</a></div></div>
+<div class="ttc" id="astructButton_html"><div class="ttname"><a href="structButton.html">Button</a></div><div class="ttdoc">Estado e eventos de um botão.</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00029">library.h:29</a></div></div>
+<div class="ttc" id="astructButton_html_a1180b2e2a71a187a77e771c5714eb398"><div class="ttname"><a href="structButton.html#a1180b2e2a71a187a77e771c5714eb398">Button::previous_state</a></div><div class="ttdeci">bool previous_state</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00032">library.h:32</a></div></div>
+<div class="ttc" id="astructButton_html_a32cfb4195f1ffed5250c4d8abc788deb"><div class="ttname"><a href="structButton.html#a32cfb4195f1ffed5250c4d8abc788deb">Button::released_event</a></div><div class="ttdeci">bool released_event</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00034">library.h:34</a></div></div>
+<div class="ttc" id="astructButton_html_a539d8891b81a38417aa06a509152a2d9"><div class="ttname"><a href="structButton.html#a539d8891b81a38417aa06a509152a2d9">Button::gpio</a></div><div class="ttdeci">uint gpio</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00030">library.h:30</a></div></div>
+<div class="ttc" id="astructButton_html_a5e7b737e832d3567e3bb1fa0b5064b76"><div class="ttname"><a href="structButton.html#a5e7b737e832d3567e3bb1fa0b5064b76">Button::pressed</a></div><div class="ttdeci">bool pressed</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00031">library.h:31</a></div></div>
+<div class="ttc" id="astructButton_html_a70b0e24ab69d02f5cd5aa24fd7a7e9b7"><div class="ttname"><a href="structButton.html#a70b0e24ab69d02f5cd5aa24fd7a7e9b7">Button::last_change</a></div><div class="ttdeci">uint32_t last_change</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00036">library.h:36</a></div></div>
+<div class="ttc" id="astructButton_html_a7ee8485d19603ca64d69790149d82a70"><div class="ttname"><a href="structButton.html#a7ee8485d19603ca64d69790149d82a70">Button::pressed_event</a></div><div class="ttdeci">bool pressed_event</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00033">library.h:33</a></div></div>
+<div class="ttc" id="astructButton_html_aac16e354559acd6d61edf7fc4b38127e"><div class="ttname"><a href="structButton.html#aac16e354559acd6d61edf7fc4b38127e">Button::clicked_event</a></div><div class="ttdeci">bool clicked_event</div><div class="ttdef"><b>Definição</b> <a href="library_8h_source.html#l00035">library.h:35</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

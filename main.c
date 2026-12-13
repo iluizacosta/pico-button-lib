@@ -1,16 +1,31 @@
+/**
+ * @file main.c
+ * @brief Programa de demonstração da biblioteca de botões.
+ *
+ * Lê os botões A e B da BitDogLab, imprime os eventos pela saída serial
+ * (USB) e controla a cor do LED RGB de acordo com o estado dos botões.
+ */
 
 #include <stdio.h>
 #include "pico/stdlib.h"
 #include "library.h"
 
-#define LED_RED 13
-#define LED_GREEN 11
-#define LED_BLUE 12
+/** @name Pinos do LED RGB
+ *  @{ */
+#define LED_RED 13   /**< GPIO do canal vermelho do LED RGB. */
+#define LED_GREEN 11 /**< GPIO do canal verde do LED RGB. */
+#define LED_BLUE 12  /**< GPIO do canal azul do LED RGB. */
+/** @} */
 
-#define BUTTON_A 5
-#define BUTTON_B 6
+/** @name Pinos dos botões
+ *  @{ */
+#define BUTTON_A 5 /**< GPIO do botão A. */
+#define BUTTON_B 6 /**< GPIO do botão B. */
+/** @} */
 
-// Configura as saídas do LED RGB
+/**
+ * @brief Configura os pinos do LED RGB como saída e os mantém apagados.
+ */
 void led_init()
 {
     gpio_init(LED_RED);
@@ -28,7 +43,13 @@ void led_init()
     gpio_put(LED_BLUE, 0);
 }
 
-// Controla as cores do LED
+/**
+ * @brief Define a cor do LED RGB ligando ou desligando cada canal.
+ *
+ * @param[in] red   @c true para acender o canal vermelho.
+ * @param[in] green @c true para acender o canal verde.
+ * @param[in] blue  @c true para acender o canal azul.
+ */
 void led_color(bool red, bool green, bool blue)
 {
     gpio_put(LED_RED, red);
@@ -36,6 +57,17 @@ void led_color(bool red, bool green, bool blue)
     gpio_put(LED_BLUE, blue);
 }
 
+/**
+ * @brief Ponto de entrada do programa.
+ *
+ * Inicializa a saída serial, o LED e os botões A e B. No laço principal:
+ * -# atualiza o estado dos botões;
+ * -# imprime no terminal os eventos de pressionar, soltar e clicar;
+ * -# ajusta o LED: rosa com apenas A pressionado, azul com apenas B
+ *    pressionado e apagado nos demais casos.
+ *
+ * @return Nunca retorna (laço infinito).
+ */
 int main()
 {
     stdio_init_all();

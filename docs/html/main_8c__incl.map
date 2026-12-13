@@ -1,0 +1,10 @@
+<map id="main.c" name="main.c">
+<area shape="rect" id="Node000001" title="Programa de demonstração da biblioteca de botões." alt="" coords="76,5,143,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,72,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,33,62,71,58,67,96,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="96,152,197,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="115,30,143,138,138,139,110,32"/>
+<area shape="rect" id="Node000004" href="$library_8h.html" title="Biblioteca de gerenciamento de eventos de botões (com debounce)." alt="" coords="147,79,221,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="123,29,164,67,160,71,119,33"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="180,106,161,141,157,139,175,103"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="library.h" name="library.h">
+<area shape="rect" id="Node000001" title="Biblioteca de gerenciamento de eventos de botões (com debounce)." alt="" coords="51,5,126,31"/>
+<area shape="rect" id="Node000002" href="$library_8c.html" title="Implementação da biblioteca de gerenciamento de botões." alt="" coords="5,79,79,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,44,52,80,47,77,71,41"/>
+<area shape="rect" id="Node000003" href="$main_8c.html" title="Programa de demonstração da biblioteca de botões." alt="" coords="103,79,170,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="106,41,131,77,127,80,102,44"/>
+</map>
