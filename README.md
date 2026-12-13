@@ -143,9 +143,22 @@ Eventos:                 pressed_event      released_event
 
 ### Com o VS Code (recomendado)
 
-Instale a extensão **Raspberry Pi Pico**, abra a pasta do projeto e use o botão **Compile**.
+1. Instale a extensão **Raspberry Pi Pico** e abra a pasta do projeto.
+2. Conecte a placa ao computador pelo cabo USB.
+3. Coloque a placa em modo de gravação (**BOOTSEL**): segure o botão **BOOTSEL** e pressione o botão **RESET** ao mesmo tempo.
+4. Na extensão, clique em **Run Project**. Ele compila o projeto e grava o programa na placa.
+
+### Monitor serial
+
+Para ver as mensagens do `printf` (eventos dos botões), use a extensão **Serial Monitor** do VS Code:
+
+1. Depois de gravar, abra o **Serial Monitor**.
+2. Selecione a porta USB da placa.
+3. Aperte os botões A e B e acompanhe os eventos no terminal.
 
 ### Pela linha de comando
+
+Se preferir não usar o VS Code:
 
 ```bash
 git clone https://github.com/iluizacosta/pico-button-lib.git
@@ -156,14 +169,13 @@ cmake ..
 make -j4
 ```
 
-### Gravando na placa
+Para gravar manualmente:
 
-1. Segure o botão **BOOTSEL** e conecte o cabo USB (ou reinicie a placa).
-2. A placa aparece como um disco removível.
+1. Coloque a placa em modo **BOOTSEL** (segure **BOOTSEL** e pressione **RESET**).
+2. A placa aparece no computador como um disco removível.
 3. Copie `build/button-manager-project.uf2` para esse disco.
 4. A placa reinicia sozinha e o programa começa a rodar.
 
-Para ver as mensagens no terminal, abra o monitor serial na porta USB da placa.
 
 ## Documentação
 
