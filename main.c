@@ -22,18 +22,18 @@ void led_init()
     gpio_init(LED_BLUE);
     gpio_set_dir(LED_BLUE, GPIO_OUT);
 
-    // LED RGB desligado (acionamento ativo em nível baixo)
-    gpio_put(LED_RED, 1);
-    gpio_put(LED_GREEN, 1);
-    gpio_put(LED_BLUE, 1);
+    // Todos os canais desligados
+    gpio_put(LED_RED, 0);
+    gpio_put(LED_GREEN, 0);
+    gpio_put(LED_BLUE, 0);
 }
 
 // Controla as cores do LED
 void led_color(bool red, bool green, bool blue)
 {
-    gpio_put(LED_RED, !red);
-    gpio_put(LED_GREEN, !green);
-    gpio_put(LED_BLUE, !blue);
+    gpio_put(LED_RED, red);
+    gpio_put(LED_GREEN, green);
+    gpio_put(LED_BLUE, blue);
 }
 
 int main()
@@ -54,21 +54,31 @@ int main()
         button_update(&button_a);
         button_update(&button_b);
 
-        // Identifica eventos de pressionamento
+        // Eventos do botão A
         if (button_was_pressed(&button_a))
         {
             printf("Botao A pressionado!\n");
         }
 
+        if (button_was_released(&button_a))
+        {
+            printf("Botao A solto!\n");
+        }
+
+        if (button_was_clicked(&button_a))
+        {
+            printf("Clique no botao A!\n");
+        }
+
+        // Eventos do botão B
         if (button_was_pressed(&button_b))
         {
             printf("Botao B pressionado!\n");
         }
 
-        // Identifica eventos de clique
-        if (button_was_clicked(&button_a))
+        if (button_was_released(&button_b))
         {
-            printf("Clique no botao A!\n");
+            printf("Botao B solto!\n");
         }
 
         if (button_was_clicked(&button_b))
@@ -82,7 +92,7 @@ int main()
 
         if (a && !b)
         {
-            led_color(true, false, false); // Vermelho
+            led_color(true, false, true); // Rosa
         }
         else if (b && !a)
         {
