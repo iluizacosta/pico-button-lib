@@ -102,7 +102,7 @@ int main()
             printf("Clique no botao A!\n");
         }
 
-        // Eventos do botão B
+        // eventos do botão B
         if (button_was_pressed(&button_b))
         {
             printf("Botao B pressionado!\n");
